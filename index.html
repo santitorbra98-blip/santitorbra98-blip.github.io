@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santiago Torres</title>
+<meta name="description" content="Portfolio de Santiago Torres, desarrollador web: proyectos, demos y código.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Santiago Torres, desarrollador web">
+<meta property="og:description" content="Proyectos, demos y código.">
+<meta property="og:url" content="https://santitorbra98-blip.github.io/">
+<meta property="og:image" content="https://santitorbra98-blip.github.io/img/vista-previa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff5b35'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-weight='700' font-size='16' text-anchor='middle' fill='%231a0f0b'%3EST%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#proyectos">Saltar a los proyectos</a>
+<header class="banda portada">
+  <nav aria-label="Principal">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#tecnologias">Tecnologías</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="presentacion">
+    <div>
+      <h1>Santiago Torres</h1>
+      <p>Desarrollo aplicaciones web, desde la base de datos hasta la pantalla.</p>
+      <div class="acciones">
+        <a class="boton" href="#proyectos">Ver proyectos</a>
+        <a class="boton claro" href="https://github.com/santitorbra98-blip">GitHub</a>
+      </div>
+    </div>
+    <div class="ventanas" aria-hidden="true">
+      <img src="img/scan2order-lite.webp" alt="" width="1280" height="640">
+      <img src="img/followme.webp" alt="" width="1280" height="640">
+      <img src="img/dame-mi-cambio.webp" alt="" width="1280" height="640">
+    </div>
+  </div>
+</header>
+<main>
+  <section class="banda" id="proyectos">
+    <h2>Proyectos destacados</h2>
+    <div id="destacados"></div>
+    <h2>Otros proyectos</h2>
+    <div id="otros"></div>
+    <noscript><p>Activa JavaScript para ver las fichas, o visita <a href="https://github.com/santitorbra98-blip">mi perfil de GitHub</a>.</p></noscript>
+  </section>
+  <section class="banda tinta" id="tecnologias">
+    <h2>Tecnologías</h2>
+    <dl>
+      <div><dt>Interfaz</dt><dd>Vue 3, JavaScript, HTML y CSS</dd></div>
+      <div><dt>Servidor</dt><dd>Java, Spring Boot, PHP y Laravel</dd></div>
+      <div><dt>Datos y entorno</dt><dd>PostgreSQL, Docker, Linux y Git</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="banda" id="contacto">
+  <h2>¿Hablamos?</h2>
+  <p>Me encuentras en <a href="https://github.com/santitorbra98-blip">GitHub</a>.</p>
+</footer>
+<script src="proyectos.js"></script>
+<script>
+{
+  const ficha = p => `<article>
+    <img src="${p.imagen}" alt="${p.alt}" width="1280" height="640" loading="lazy">
+    <div>
+      <h3>${p.nombre}</h3>
+      <p class="resumen">${p.resumen}</p>
+      ${p.detalle ? `<p>${p.detalle}</p>` : ""}
+      <ul aria-label="Tecnologías">${p.tecnologias.map(t => `<li>${t}</li>`).join("")}</ul>
+      <p class="enlaces"><a href="${p.web}" aria-label="${p.textoWeb}: ${p.nombre}">${p.textoWeb}</a><a href="${p.codigo}" aria-label="Ver código: ${p.nombre}">Ver código</a></p>
+    </div>
+  </article>`;
+  const pintar = (id, si) => document.getElementById(id).innerHTML = PROYECTOS.filter(p => p.destacado === si).map(ficha).join("");
+  pintar("destacados", true);
+  pintar("otros", false);
+}
+</script>
+</body>
+</html>
