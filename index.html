@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Santiago Torres</title>
-<meta name="description" content="Portfolio de Santiago Torres, desarrollador web: proyectos, demos y código.">
+<title>Santiago Torres, desarrollador de soluciones web</title>
+<meta name="description" content="Diseño cómo encaja todo, desde los datos hasta el despliegue, y lo llevo hasta que funciona.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Santiago Torres, desarrollador web">
-<meta property="og:description" content="Proyectos, demos y código.">
+<meta property="og:title" content="Santiago Torres, desarrollador de soluciones web">
+<meta property="og:description" content="Diseño cómo encaja todo, desde los datos hasta el despliegue, y lo llevo hasta que funciona.">
 <meta property="og:url" content="https://santitorbra98-blip.github.io/">
 <meta property="og:image" content="https://santitorbra98-blip.github.io/img/vista-previa.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,13 +20,14 @@
 <header class="banda portada">
   <nav aria-label="Principal">
     <a href="#proyectos">Proyectos</a>
-    <a href="#tecnologias">Tecnologías</a>
+    <a href="#como-trabajo">Cómo trabajo</a>
     <a href="#contacto">Contacto</a>
   </nav>
   <div class="presentacion">
     <div>
       <h1>Santiago Torres</h1>
-      <p>Desarrollo aplicaciones web, desde la base de datos hasta la pantalla.</p>
+      <p class="titulo">Desarrollador de soluciones web</p>
+      <p>Diseño cómo encaja todo, desde los datos hasta el despliegue, y lo llevo hasta que funciona.</p>
       <div class="acciones">
         <a class="boton" href="#proyectos">Ver proyectos</a>
         <a class="boton claro" href="https://github.com/santitorbra98-blip">GitHub</a>
@@ -47,13 +48,15 @@
     <div id="otros"></div>
     <noscript><p>Activa JavaScript para ver las fichas, o visita <a href="https://github.com/santitorbra98-blip">mi perfil de GitHub</a>.</p></noscript>
   </section>
-  <section class="banda tinta" id="tecnologias">
-    <h2>Tecnologías</h2>
-    <dl>
-      <div><dt>Interfaz</dt><dd>Vue 3, JavaScript, HTML y CSS</dd></div>
-      <div><dt>Servidor</dt><dd>Java, Spring Boot, PHP y Laravel</dd></div>
-      <div><dt>Datos y entorno</dt><dd>PostgreSQL, Docker, Linux y Git</dd></div>
-    </dl>
+  <section class="banda tinta" id="como-trabajo">
+    <h2>Cómo trabajo</h2>
+    <ol class="pasos">
+      <li><h3>Entender</h3><p>Empiezo por el problema y por quién lo tiene, no por la herramienta.</p></li>
+      <li><h3>Diseñar</h3><p>Decido qué piezas hacen falta, cómo se comunican y quién puede ver cada dato.</p></li>
+      <li><h3>Construir</h3><p>Avanzo por partes que ya se pueden probar, sin añadir lo que no hace falta.</p></li>
+      <li><h3>Poner en marcha</h3><p>Compruebo que funciona, lo despliego y lo dejo documentado.</p></li>
+    </ol>
+    <p class="base">Trabajo sobre todo con Java, PHP, Vue, PostgreSQL y Docker, y elijo según el proyecto.</p>
   </section>
 </main>
 <footer class="banda" id="contacto">
@@ -69,6 +72,7 @@
       <h3>${p.nombre}</h3>
       <p class="resumen">${p.resumen}</p>
       ${p.detalle ? `<p>${p.detalle}</p>` : ""}
+      ${p.decision ? `<p><strong>La decisión clave:</strong> ${p.decision}</p>` : ""}
       <ul aria-label="Tecnologías">${p.tecnologias.map(t => `<li>${t}</li>`).join("")}</ul>
       <p class="enlaces"><a href="${p.web}" aria-label="${p.textoWeb}: ${p.nombre}">${p.textoWeb}</a><a href="${p.codigo}" aria-label="Ver código: ${p.nombre}">Ver código</a></p>
     </div>
