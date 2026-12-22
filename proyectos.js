@@ -3,6 +3,28 @@
 // Este archivo es público: no pongas aquí borradores ni datos internos.
 const PROYECTOS = [
   {
+    nombre: "Pandora",
+    destacado: true,
+    resumen: "Gestor de contraseñas para oficinas, en un servidor de la propia oficina y accesible solo por VPN.",
+    detalle: "Una oficina comparte contraseñas, claves de API y accesos a bases de datos. Pandora las guarda cifradas y añade un panel en español: altas y bajas de empleados, departamentos y permisos, una llave de VPN por dispositivo, auditoría y copias cifradas cada noche. Al dar de baja a alguien, lista las contraseñas que hay que cambiar.",
+    decision: "la VPN es la única puerta de entrada: nada se ve desde Internet, y cada dispositivo tiene su propia llave, que se puede retirar sin tocar las demás.",
+    tecnologias: ["Java 21", "Spring Boot", "PostgreSQL", "Docker", "WireGuard", "Caddy"],
+    imagen: "img/pandora.webp",
+    alt: "Panel de Pandora: al dar de baja a una empleada, lista las colecciones cuyas contraseñas conviene cambiar",
+    nota: "Proyecto de empresa: código privado. Captura con datos de ejemplo."
+  },
+  {
+    nombre: "TheTopColours",
+    destacado: true,
+    resumen: "Diseño web para una distribuidora de productos de estética para profesionales.",
+    detalle: "Tienda, catálogos, formación y proyectos de reformas en una sola web, con el presupuesto y WhatsApp siempre a mano y adaptada al móvil.",
+    tecnologias: ["WordPress", "WooCommerce", "Divi", "CSS"],
+    imagen: "img/thetopcolours.webp",
+    alt: "Portada de TheTopColours: «La belleza de elegir calidad», con productos de estética",
+    web: "https://www.thetopcolours.com/",
+    textoWeb: "Visitar la web"
+  },
+  {
     nombre: "Scan2Order Lite",
     destacado: true,
     resumen: "Para que un restaurante cambie su carta sin volver a imprimirla.",
@@ -17,7 +39,7 @@ const PROYECTOS = [
   },
   {
     nombre: "Dame Mi Cambio",
-    destacado: true,
+    destacado: false,
     resumen: "Entrenador de agilidad mental para preparar a empleados de bingo.",
     detalle: "Reproduce el sistema de venta de cartones de los bingos: el empleado cobra, calcula el cambio contra el reloj y atiende a clientes molestos que le preguntan por la operación. Al terminar, muestra los aciertos.",
     decision: "funciona entero en el navegador, sin servidor ni registro. Se abre el enlace y se empieza a practicar.",

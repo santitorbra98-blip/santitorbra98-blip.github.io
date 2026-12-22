@@ -34,9 +34,9 @@
       </div>
     </div>
     <div class="ventanas" aria-hidden="true">
+      <img src="img/thetopcolours.webp" alt="" width="1280" height="640">
+      <img src="img/pandora.webp" alt="" width="1280" height="640">
       <img src="img/scan2order-lite.webp" alt="" width="1280" height="640">
-      <img src="img/followme.webp" alt="" width="1280" height="640">
-      <img src="img/dame-mi-cambio.webp" alt="" width="1280" height="640">
     </div>
   </div>
 </header>
@@ -74,7 +74,8 @@
       ${p.detalle ? `<p>${p.detalle}</p>` : ""}
       ${p.decision ? `<p><strong>La decisión clave:</strong> ${p.decision}</p>` : ""}
       <ul aria-label="Tecnologías">${p.tecnologias.map(t => `<li>${t}</li>`).join("")}</ul>
-      <p class="enlaces"><a href="${p.web}" aria-label="${p.textoWeb}: ${p.nombre}">${p.textoWeb}</a><a href="${p.codigo}" aria-label="Ver código: ${p.nombre}">Ver código</a></p>
+      <p class="enlaces">${p.web ? `<a href="${p.web}" aria-label="${p.textoWeb}: ${p.nombre}">${p.textoWeb}</a>` : ""}${p.codigo ? `<a href="${p.codigo}" aria-label="Ver código: ${p.nombre}">Ver código</a>` : ""}</p>
+      ${p.nota ? `<p class="nota">${p.nota}</p>` : ""}
     </div>
   </article>`;
   const pintar = (id, si) => document.getElementById(id).innerHTML = PROYECTOS.filter(p => p.destacado === si).map(ficha).join("");
