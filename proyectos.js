@@ -10,7 +10,7 @@ const PROYECTOS = [
     decision: "la VPN es la única puerta de entrada: nada se ve desde Internet, y cada dispositivo tiene su propia llave, que se puede retirar sin tocar las demás.",
     tecnologias: ["Java 21", "Spring Boot", "PostgreSQL", "Docker", "WireGuard", "Caddy"],
     imagen: "img/pandora.webp",
-    alt: "Panel de Pandora: al dar de baja a una empleada, lista las colecciones cuyas contraseñas conviene cambiar",
+    alt: "Panel de Pandora en modo noche: colecciones de contraseñas con su departamento y nivel de acceso",
     nota: "Proyecto de empresa: código privado. Captura con datos de ejemplo."
   },
   {
@@ -32,7 +32,7 @@ const PROYECTOS = [
     decision: "los permisos se comprueban en el servidor, no solo en la pantalla, para que nadie pueda tocar la carta de otro restaurante.",
     tecnologias: ["Vue 3", "Laravel 12", "PostgreSQL", "Docker", "Playwright"],
     imagen: "img/scan2order-lite.webp",
-    alt: "Portada de Scan2Order: digitaliza tu carta y compártela con un QR",
+    alt: "Carta pública de Scan2Order para un restaurante de ejemplo, con secciones, buscador y precios",
     web: "https://santitorbra98-blip.github.io/scan2order-lite/",
     textoWeb: "Ver documentación",
     codigo: "https://github.com/santitorbra98-blip/scan2order-lite"
