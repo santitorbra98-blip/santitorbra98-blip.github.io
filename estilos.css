@@ -29,8 +29,8 @@ nav a:hover{text-decoration:underline}
 .boton:hover{background:#fff;color:var(--tinta)}
 .ventanas{position:relative;aspect-ratio:1/.86}
 .ventanas img{position:absolute;width:84%;border-radius:10px;box-shadow:0 14px 34px #5b170466}
-.ventanas img:nth-child(1){top:0;right:-12%}
-.ventanas img:nth-child(2){top:27%;left:0}
+.ventanas img:nth-child(1){top:0;right:-12%;z-index:3}
+.ventanas img:nth-child(2){top:27%;left:0;z-index:2}
 .ventanas img:nth-child(3){top:54%;right:-6%}
 
 article img{border-radius:10px;border:1px solid var(--linea);width:100%}
