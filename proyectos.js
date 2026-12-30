@@ -25,6 +25,19 @@ const PROYECTOS = [
     textoWeb: "Visitar la web"
   },
   {
+    nombre: "Quedadapp",
+    destacado: true,
+    resumen: "Para que un grupo de amigos encuentre cuándo quedar sin cien mensajes.",
+    detalle: "Cada persona marca las horas en que está libre y la app propone los mejores huecos, con quién puede en cada uno. Permite indicar quién tiene que estar sí o sí, confirmar la quedada y compartirla por WhatsApp.",
+    decision: "no hay cuentas ni contraseñas. Se entra con un enlace o un código, y los grupos sin actividad durante seis meses se borran solos.",
+    tecnologias: ["JavaScript", "Cloudflare Workers", "D1 (SQLite)", "Vitest"],
+    imagen: "img/quedadapp.webp",
+    alt: "Quedadapp: los mejores huecos para un grupo de ejemplo, con la mejor opción destacada",
+    web: "https://cuando-quedamos.cuando-quedamos.workers.dev/",
+    textoWeb: "Probar la app",
+    nota: "Código privado. Captura con datos de ejemplo."
+  },
+  {
     nombre: "Scan2Order Lite",
     destacado: true,
     resumen: "Para que un restaurante cambie su carta sin volver a imprimirla.",
@@ -49,17 +62,5 @@ const PROYECTOS = [
     web: "https://santitorbra98-blip.github.io/DameMiCambio/",
     textoWeb: "Probar el entrenador",
     codigo: "https://github.com/santitorbra98-blip/DameMiCambio"
-  },
-  {
-    nombre: "FollowMe?",
-    destacado: false,
-    resumen: "Compara tus listas de seguidores y seguidos de Instagram y te dice quién no te sigue de vuelta.",
-    decision: "se pegan las listas a mano, así que no pide la contraseña, y la comparación no sale del navegador.",
-    tecnologias: ["JavaScript", "HTML", "CSS"],
-    imagen: "img/followme.webp",
-    alt: "Comparador de Instagram con dos listas de usuarios de ejemplo",
-    web: "https://santitorbra98-blip.github.io/FollowMe-/",
-    textoWeb: "Probar",
-    codigo: "https://github.com/santitorbra98-blip/FollowMe-"
   }
 ];
