@@ -38,6 +38,19 @@ const PROYECTOS = [
     nota: "Código privado. Captura con datos de ejemplo."
   },
   {
+    nombre: "Respira Conmigo",
+    destacado: true,
+    resumen: "Propuesta de web para una clínica de fisioterapia respiratoria en Tenerife.",
+    detalle: "Prototipo navegable. La portada acompaña una respiración a medida que se desliza la página, y después presenta las áreas de atención, la clínica y un catálogo de productos.",
+    tecnologias: ["JavaScript", "HTML", "CSS", "Python"],
+    imagen: "img/respira-conmigo.webp",
+    alt: "Portada de Respira Conmigo, con una mujer ilustrada que respira con los ojos cerrados",
+    web: "https://santitorbra98-blip.github.io/respira-conmigo/",
+    textoWeb: "Ver prototipo",
+    codigo: "https://github.com/santitorbra98-blip/respira-conmigo",
+    nota: "Propuesta de diseño: no es la web oficial de la clínica."
+  },
+  {
     nombre: "Scan2Order Lite",
     destacado: true,
     resumen: "Para que un restaurante cambie su carta sin volver a imprimirla.",
